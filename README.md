@@ -6,8 +6,8 @@ bot et serveur dans docker
 Roadmap : 
 - [ ] Serveur minecraft dans docker 
     - [x] Serveur de base avec mod 
+    - [x] Rajouter le mod chunckloader
     - [ ] Rajouter le mod WATERFrAMES  
-    - [ ] Rajouter le mod VM Computers (windows 95) 
 - [x] Bot discord qui controlle ce serveur (bot dans docker) 
 - [ ] Sauvegarde automatique avec google drive 
 - [ ] Bot discord qui parle avec une ia 

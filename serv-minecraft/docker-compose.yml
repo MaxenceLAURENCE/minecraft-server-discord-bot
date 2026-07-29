@@ -10,6 +10,7 @@ services:
             - "${MINECRAFT_PORT}:25565"
             - "${SSH_PORT}:2222" 
         environment:
+            TZ: "Europe/Paris"
             EULA: "TRUE"
             TYPE: "NEOFORGE"
             VERSION: "1.21.1"
@@ -17,7 +18,16 @@ services:
             MEMORY: ${MEMORY}
             ENABLE_SSH: "true"
             RCON_PASSWORD: ${SSH_PASSWORD}
+            # server.properties
             ONLINE_MODE: "FALSE"
+            ENABLE_COMMAND_BLOCK: ${PROPERTIES_COMMAND_BLOCK} 
+            MODE: ${PROPERTIES_GAMEMODE}
+            FORCE_GAMEMODE: "TRUE"
+            OPS: ${ADMIN_PSEUDO}
+            EXISTING_OPS_FILE: "SYNCHRONIZE"
+            ENABLE_AUTOSTOP: "TRUE"
+            AUTOSTOP_TIMEOUT_EST: ${AUTOSTOP_DELAY}
+            AUTOSTOP_TIMEOUT_INIT: ${AUTOSTOP_DELAY}
+            
         volumes:
             - ${MODS_DIR}:/data/mods
-            # - ${WORLD_VOLUME}
